@@ -1,1 +1,1 @@
-Welcome to the green-magic wiki!
+Welcome to the so-magic wiki!
